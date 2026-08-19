@@ -1,0 +1,16 @@
+
+HTTPException: By importing this from FastAPI, we can explicitly raise a 404 Not Found status code inside our code if the item doesn't exist. This clearly communicates to the client: 'We understand your request, but the item you are looking for does not exist here.'
+
+FastAPI relies heavily on a library called Pydantic.
+
+basemodel and response_model Pydantic
+
+uvicorn main:app --reload
+
+Method	Purpose	Example
+GET	Read data	Get all users
+POST	Create new data	Register a new user
+PUT	Replace existing data	Update all user details
+PATCH	Update part of existing data	Change only the user's email
+DELETE	Delete data	Remove a user
+

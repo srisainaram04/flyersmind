@@ -1,0 +1,51 @@
+
+1.what is the difference between map and filter?
+
+map() is used to transform or modify all elements in an iterable, while filter() is used to select only elements that satisfy a condition
+
+What is Sorting?
+
+Sorting means arranging data in a specific order.
+
+
+What is Tracing?
+
+Tracing means tracking each step of an algorithm to understand how it works.
+
+method to method ?
+
+Method to method calling allows one method to call another method to reuse functionality and keep code modular.”
+
+what Is time and space complexity ?
+
+Time complexity shows how fast an algorithm runs as input grows, and space complexity shows how much extra memory it uses.
+
+what are your intersts?
+
+I’m interested in learning new technologies, coding, and improving my technical and communication skills
+
+about cotivit?
+
+Cotiviti is a global healthcare analytics and technology company that helps healthcare organizations improve accuracy, quality, and efficiency in how medical claims and payments are processed
+
+what  is liner search ?
+
+Linear search is the simplest searching technique.
+It checks each element one by one until the target value is found
+
+Arrays are fixed-size data structures, while ArrayLists are dynamically resizable collections with built-in methods.
+
+
+
+bubble , insertion, selection
+
+
+Regular Expressions (Regex)
+import re
+
+text = "Connection from 192.168.1.10"
+ips = re.findall(r'\d+\.\d+\.\d+\.\d+', text)
+print(ips)
+
+
+
